@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bianca · Desarrolladora Fullstack</title>
+  <meta name="description" content="Portafolio de Bianca, desarrolladora fullstack junior.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Capas de fondo -->
+  <div class="photo" id="photo" aria-hidden="true"></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+  <canvas id="trail" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- HUD -->
+  <header class="hud hud-top">
+    <a class="logo" href="#inicio" data-goto="0">bianca<span>.dev</span></a>
+    <span class="hud-section" id="section">inicio</span>
+  </header>
+  <nav class="hud-nav" id="nav" aria-label="Secciones"></nav>
+  <div class="hud hud-bottom">
+    <span id="counter">01 / 05</span>
+    <span class="hint" id="hint">haz scroll para avanzar <i>▼</i></span>
+  </div>
+
+  <!-- Secciones del recorrido principal -->
+  <main id="panels">
+    <section class="panel" id="inicio" data-title="inicio">
+      <div class="card card-hero">
+        <p class="eyebrow">hola, soy</p>
+        <h1 class="decode">Bianca De Petris</h1>
+        <p class="role decode">Desarrolladora Fullstack Junior</p>
+        <pre class="term type">&gt; lo que hago
+construyo aplicaciones web, del backend a la interfaz
+&gt; ahora mismo
+aprendiendo todos los días y buscando nuevos desafíos</pre>
+      </div>
+    </section>
+
+    <section class="panel" id="sobre-mi" data-title="sobre mí">
+      <div class="card">
+        <h2 class="decode">sobre mí</h2>
+        <p class="type">Soy desarrolladora fullstack junior. Disfruto armar proyectos completos, desde una API sencilla hasta una interfaz con animaciones, y en cada uno aprendo algo nuevo.</p>
+        <p class="type">Todavía me queda mucho por aprender, y es justo la parte que más me gusta: preguntar, probar, equivocarme y mejorar.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="stack" data-title="stack">
+      <div class="card">
+        <h2 class="decode">stack</h2>
+        <div class="stack">
+          <div class="stack-group">
+            <h3>trabajo con</h3>
+            <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>SQL</li><li>Git</li></ul>
+          </div>
+          <div class="stack-group learning">
+            <h3>estoy aprendiendo</h3>
+            <ul><li>TypeScript</li><li>React</li><li>Three.js</li><li>Docker</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="proyectos" data-title="proyectos">
+      <div class="card card-projects">
+        <h2 class="decode">proyectos</h2>
+        <p class="note">Haz clic en un proyecto para ver el detalle.</p>
+        <!-- Se llena desde projects.js -->
+        <div class="projects" id="project-list"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="contacto" data-title="contacto">
+      <div class="card">
+        <h2 class="decode">contacto</h2>
+        <p class="type">¿Tienes un proyecto, una vacante o simplemente quieres conversar? Escríbeme, respondo pronto.</p>
+        <ul class="links">
+          <li><a href="https://github.com/Biank123" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:tu-correo@ejemplo.com">Correo</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Detalle de cada proyecto: se genera desde projects.js y se abre en un túnel lateral -->
+  <div id="details"></div>
+
+  <!-- Da la altura de scroll; cada bloque es un punto de parada -->
+  <div id="track" aria-hidden="true"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
