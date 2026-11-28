@@ -3,8 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bianca · Desarrolladora Fullstack</title>
-  <meta name="description" content="Portafolio de Bianca, desarrolladora fullstack junior.">
+  <title>Desarrolladora Full Stack en Santiago | Bianca de Petris</title>
+  <meta name="description" content="Desarrolladora full stack en Santiago. Armo interfaces, APIs e integraciones. Diseño interfaces claras y escribo código a medida para cada cliente. Revisa mis proyectos y escríbeme.">
+  <!--CANONICAL-->
+  <meta property="og:title" content="Desarrolladora Full Stack en Santiago | Bianca de Petris">
+  <meta property="og:description" content="Desarrolladora full stack en Santiago. Armo interfaces, APIs e integraciones. Diseño interfaces claras y escribo código a medida para cada cliente. Revisa mis proyectos y escríbeme.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Desarrolladora Full Stack en Santiago | Bianca de Petris">
+  <meta name="twitter:description" content="Desarrolladora full stack en Santiago. Armo interfaces, APIs e integraciones. Diseño interfaces claras y escribo código a medida para cada cliente. Revisa mis proyectos y escríbeme.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bianca de Petris",
+    "jobTitle": "Desarrolladora Full Stack",
+    "email": "biancadepetris1998@gmail.com",
+    "telephone": "+56990079068",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Santiago",
+      "addressCountry": "CL"
+    },
+    "sameAs": [
+      "https://github.com/Biank123",
+      "https://cl.linkedin.com/in/bianca-de-petris"
+    ],
+    "knowsAbout": [
+      "JavaScript",
+      "PHP",
+      "Node.js",
+      "APIs REST",
+      "integraciones",
+      "WordPress",
+      "Drupal"
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -20,71 +56,187 @@
 
   <!-- HUD -->
   <header class="hud hud-top">
-    <a class="logo" href="#inicio" data-goto="0">bianca<span>.dev</span></a>
-    <span class="hud-section" id="section">inicio</span>
+    <div class="hud-brand">
+      <a class="logo" href="#inicio" data-goto="0">bianca<span>.dev</span></a>
+      <a class="hire" href="#contacto" data-goto-section="contacto">contáctame</a>
+    </div>
+    <span class="hud-section" id="section">Inicio</span>
   </header>
   <nav class="hud-nav" id="nav" aria-label="Secciones"></nav>
   <div class="hud hud-bottom">
-    <span id="counter">01 / 05</span>
+    <span id="counter">01 / 06</span>
     <span class="hint" id="hint">haz scroll para avanzar <i>▼</i></span>
   </div>
 
   <!-- Secciones del recorrido principal -->
   <main id="panels">
-    <section class="panel" id="inicio" data-title="inicio">
+    <section class="panel" id="inicio" data-title="Inicio">
       <div class="card card-hero">
         <p class="eyebrow">hola, soy</p>
-        <h1 class="decode">Bianca De Petris</h1>
-        <p class="role decode">Desarrolladora Fullstack Junior</p>
-        <pre class="term type">&gt; lo que hago
-construyo aplicaciones web, del backend a la interfaz
-&gt; ahora mismo
-aprendiendo todos los días y buscando nuevos desafíos</pre>
+        <h1 class="decode">Bianca de Petris</h1>
+        <p class="role decode">Desarrolladora Full Stack</p>
+        <p class="type pitch">Me especializo en desarrollar soluciones web, entender sistemas completos, diagnosticar problemas complejos y construir plataformas que sigan funcionando cuando el proyecto ya está en producción.</p>
+        <ul class="labels">
+          <li>Webs Corporativas</li>
+          <li>E-commerce</li>
+          <li>Landing Pages</li>
+          <li>SEO Técnico</li>
+          <li>Core Web Vitals</li>
+          <li>Hardening web</li>
+          <li>CI/CD</li>
+          <li>Integraciones</li>
+          <li>APIs</li>
+          <li>Desarrollo a Medida</li>
+        </ul>
       </div>
     </section>
 
-    <section class="panel" id="sobre-mi" data-title="sobre mí">
+    <section class="panel" id="sobre-mi" data-title="Sobre mí">
       <div class="card">
-        <h2 class="decode">sobre mí</h2>
-        <p class="type">Soy desarrolladora fullstack junior. Disfruto armar proyectos completos, desde una API sencilla hasta una interfaz con animaciones, y en cada uno aprendo algo nuevo.</p>
-        <p class="type">Todavía me queda mucho por aprender, y es justo la parte que más me gusta: preguntar, probar, equivocarme y mejorar.</p>
+        <h2 class="decode">Sobre mí</h2>
+        <p class="type">Desarrolladora full stack en WordPress y Drupal. Mantengo y hago evolucionar sitios que ya están en producción: código propio, integraciones y hosting.</p>
+        <p class="type">Si algo falla, diagnostico la causa, documento y coordino con quien haga falta para que el sitio siga en línea. También cuido seguridad, rendimiento y el traspaso técnico.</p>
+        <div class="about-actions">
+          <button class="project" type="button" data-open="como-trabajo" data-side="-1">
+            <p class="entry-title">Cómo trabajo</p>
+            <p>Seguridad, rendimiento, CI/CD y seguimiento.</p>
+          </button>
+          <button class="project" type="button" data-open="logros" data-side="1">
+            <p class="entry-title">Logros</p>
+            <p>Resultados del cargo, con proyecto y stack.</p>
+          </button>
+        </div>
       </div>
     </section>
 
-    <section class="panel" id="stack" data-title="stack">
+    <section class="panel" id="experiencia" data-title="Experiencia">
+      <div class="card card-experience">
+        <a class="cv" href="assets/cv.html" target="_blank" rel="noopener">Descargar CV</a>
+        <h2 class="decode">Experiencia</h2>
+        <div class="timeline-scroll">
+          <p class="type">En Rompecabeza desde 2024, jornada completa.</p>
+          <ol class="timeline">
+            <li>
+              <h3>ahora</h3>
+              <p class="timeline-role"><a href="https://rompecabeza.cl" target="_blank" rel="noopener">Rompecabeza</a></p>
+              <p class="job-now">Desarrolladora Full Stack · 2024 – actualidad</p>
+              <p>Contrato indefinido. Sitios WordPress y Drupal en producción, integraciones, hosting y respuesta ante incidentes.</p>
+            </li>
+            <li>
+              <h3>2024</h3>
+              <p class="timeline-role">Generation Chile</p>
+              <p class="job-now">Desarrolladora Full Stack JavaScript</p>
+              <p>Mayo – agosto 2024 · intensivo de 536 horas</p>
+            </li>
+            <li>
+              <h3>2021 – 2023</h3>
+              <p class="timeline-role">Universidad de Chile</p>
+              <p class="job-now">Pedagogía en Educación Media, mención Filosofía</p>
+              <p>Completa</p>
+            </li>
+            <li>
+              <h3>2019 – 2021</h3>
+              <p class="timeline-role">Universidad de Chile</p>
+              <p class="job-now">Licenciatura en Filosofía</p>
+              <p>Completa</p>
+            </li>
+          </ol>
+          <h3 class="certs-title">certificaciones</h3>
+          <ul class="certs">
+            <li><strong>Linux: administración de servidores</strong> <span>Udemy · 2025</span></li>
+            <li><strong>Curso SEO: posicionamiento web desde cero</strong> <span>Udemy · 2025</span></li>
+            <li><strong>Fundamentos profesionales del desarrollo de software</strong> <span>LinkedIn Learning · 2024</span></li>
+            <li><strong>Fundamentos de ciberseguridad</strong> <span>LinkedIn Learning · 2024</span></li>
+            <li><strong>Diseño web con HTML5 + CSS</strong> <span>AIEP · 2024</span></li>
+            <li><strong>Figma</strong> <span>Desafío LATAM · 2024</span></li>
+            <li><strong>CSS avanzado</strong> <span>Desafío LATAM · 2024</span></li>
+            <li><strong>WordPress</strong> <span>SENCE · 2024</span></li>
+            <li><strong>SQL interactivo</strong> <span>Desafío LATAM · 2024</span></li>
+            <li><strong>Fundamentos de Git y GitHub</strong> <span>Desafío LATAM · 2024</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="stack" data-title="Stack">
       <div class="card">
-        <h2 class="decode">stack</h2>
+        <h2 class="decode">Stack</h2>
         <div class="stack">
           <div class="stack-group">
-            <h3>trabajo con</h3>
-            <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>SQL</li><li>Git</li></ul>
+            <h3>backend</h3>
+            <ul><li>PHP</li><li>Node.js</li><li>Express</li><li>Python</li><li>SQL</li></ul>
           </div>
-          <div class="stack-group learning">
-            <h3>estoy aprendiendo</h3>
-            <ul><li>TypeScript</li><li>React</li><li>Three.js</li><li>Docker</li></ul>
+          <div class="stack-group">
+            <h3>frontend</h3>
+            <ul><li>JavaScript</li><li>React</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li></ul>
+          </div>
+          <div class="stack-group">
+            <h3>cms</h3>
+            <ul><li>WordPress</li><li>Drupal 11</li><li>WooCommerce</li><li>Liferay</li></ul>
+          </div>
+          <div class="stack-group">
+            <h3>infraestructura</h3>
+            <ul><li>SSH</li><li>Linux</li><li>Apache</li><li>LiteSpeed</li><li>cPanel</li><li>Composer</li><li>Drush</li><li>MySQL</li></ul>
+          </div>
+          <div class="stack-group">
+            <h3>integraciones</h3>
+            <ul><li>APIs REST</li><li>OAuth 2.0</li><li>Google Cloud</li><li>Google Sheets API</li><li>reCAPTCHA v3</li><li>Datadog</li><li>Monolog</li><li>CRM Keirón</li></ul>
+          </div>
+          <div class="stack-group">
+            <h3>herramientas</h3>
+            <ul><li>Git</li><li>GitHub Actions</li><li>SonarQube</li><li>VS Code</li><li>Cursor</li><li>Jira</li><li>Notion</li><li>Figma</li></ul>
+          </div>
+          <div class="stack-group">
+            <h3>práctica</h3>
+            <ul><li>Scrum</li><li>Kanban</li><li>Git Flow</li><li>CI/CD</li><li>Code Review</li><li>Clean Code</li></ul>
+          </div>
+          <div class="stack-group">
+            <h3>idiomas</h3>
+            <ul><li>Español nativo</li><li>Inglés C1</li></ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="panel" id="proyectos" data-title="proyectos">
+    <section class="panel" id="proyectos" data-title="Proyectos">
       <div class="card card-projects">
-        <h2 class="decode">proyectos</h2>
-        <p class="note">Haz clic en un proyecto para ver el detalle.</p>
+        <h2 class="decode">Proyectos</h2>
+        <p class="note">Arrastra para girar el anillo. Un clic abre el proyecto.</p>
         <!-- Se llena desde projects.js -->
         <div class="projects" id="project-list"></div>
       </div>
     </section>
 
-    <section class="panel" id="contacto" data-title="contacto">
+    <section class="panel" id="contacto" data-title="Contacto">
       <div class="card">
-        <h2 class="decode">contacto</h2>
-        <p class="type">¿Tienes un proyecto, una vacante o simplemente quieres conversar? Escríbeme, respondo pronto.</p>
-        <ul class="links">
-          <li><a href="https://github.com/Biank123" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="mailto:tu-correo@ejemplo.com">Correo</a></li>
-        </ul>
+        <h2 class="decode">Contacto</h2>
+        <p class="type">Estoy en Santiago de Chile. Si tienes un proyecto o una vacante, escríbeme.</p>
+        <div class="contact-split">
+          <form class="contact-form" id="contact-form" action="contacto.php" method="post">
+            <label>Nombre
+              <input name="nombre" type="text" required maxlength="80" autocomplete="name" data-clean="name" placeholder="¿Cómo te llamas?">
+            </label>
+            <label>Correo
+              <input name="correo" type="email" required maxlength="120" autocomplete="email" inputmode="email" data-clean="email" placeholder="tu-correo@gmail.com">
+            </label>
+            <label>Mensaje
+              <textarea name="mensaje" required minlength="10" maxlength="2000" rows="3" data-clean="message" placeholder="Cuéntame más sobre el proyecto o la vacante..."></textarea>
+            </label>
+            <div class="hp" aria-hidden="true">
+              <label>Sitio web
+                <input name="sitio" type="text" tabindex="-1" autocomplete="off">
+              </label>
+            </div>
+            <input type="hidden" name="ts" value="">
+            <button type="submit">Enviar</button>
+          </form>
+          <ul class="links">
+            <li><a href="https://github.com/Biank123" target="_blank" rel="noopener" data-tip="https://github.com/Biank123">GitHub</a></li>
+            <li><a class="alt" href="https://cl.linkedin.com/in/bianca-de-petris" target="_blank" rel="noopener" data-tip="https://cl.linkedin.com/in/bianca-de-petris">LinkedIn</a></li>
+            <li><a class="gold" href="tel:+56990079068" data-copy="+569 90079068" data-label="Teléfono" data-tip="+569 90079068">Teléfono</a></li>
+            <li><a class="rose" href="mailto:biancadepetris1998@gmail.com" data-copy="biancadepetris1998@gmail.com" data-label="Correo" data-tip="biancadepetris1998@gmail.com">Correo</a></li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>
@@ -92,9 +244,123 @@ aprendiendo todos los días y buscando nuevos desafíos</pre>
   <!-- Detalle de cada proyecto: se genera desde projects.js y se abre en un túnel lateral -->
   <div id="details"></div>
 
+  <article class="detail detail-skills" data-detail="como-trabajo" data-side="-1" data-anchor="section" data-from="sobre-mi" aria-hidden="true">
+    <div class="card card-detail">
+      <button class="back" type="button" data-close>Volver atrás</button>
+      <div class="detail-line">
+        <p class="eyebrow">Sobre mí</p>
+        <span class="detail-kicker" aria-hidden="true">—</span>
+        <h2 class="decode">Cómo trabajo</h2>
+      </div>
+      <div class="skills-scroll">
+        <ol class="skills">
+          <li class="skill">
+            <span class="skill-index">01</span>
+            <p class="skill-name">Seguridad y rendimiento</p>
+            <p>Aplico protocolos de seguridad en lo que queda a mi cargo y vigilo el rendimiento: mido, corrijo lo que lo frena y dejo el sitio más estable.</p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">02</span>
+            <p class="skill-name">Integración continua</p>
+            <p>El código entra por Git Flow. GitHub Actions corre el flujo y SonarQube escanea el repositorio antes de darlo por integrado.</p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">03</span>
+            <p class="skill-name">Seguimiento</p>
+            <p>Las solicitudes las llevo en Jira. Ahí queda qué se pidió, en qué está y qué falta, para que el equipo vea el mismo estado.</p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">04</span>
+            <p class="skill-name">Diagnóstico</p>
+            <p>Si algo falla, busco la causa en el código, el servidor o la integración. Documento el hallazgo y coordino el arreglo.</p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">05</span>
+            <p class="skill-name">Traspaso</p>
+            <p>Dejo escritos los accesos, las integraciones y los pasos para operar el sitio, de modo que otra persona pueda seguir sin empezar de cero.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </article>
+
+  <article class="detail detail-skills" data-detail="logros" data-side="1" data-anchor="section" data-from="sobre-mi" aria-hidden="true">
+    <div class="card card-detail">
+      <button class="back" type="button" data-close>Volver atrás</button>
+      <div class="detail-line">
+        <p class="eyebrow">Sobre mí</p>
+        <span class="detail-kicker" aria-hidden="true">—</span>
+        <h2 class="decode">Logros</h2>
+      </div>
+      <div class="skills-scroll">
+        <ol class="skills">
+          <li class="skill">
+            <span class="skill-index">01</span>
+            <p class="skill-name">Sitio en tres semanas</p>
+            <p>Desarrollé y dejé en producción el sitio corporativo de Achs Salud en Drupal, desde cero, en tres semanas: arquitectura de contenidos, filtro de noticias, buscadores, formularios, SEO técnico, integraciones y más de diez páginas.</p>
+            <p class="logro-meta">Desarrolladora Full Stack · Drupal 11, PHP, Google Sheets API</p>
+            <p class="logro-links"><button type="button" data-open="los-coihues">Clínica Los Coihues</button></p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">02</span>
+            <p class="skill-name">Dos incidentes a la vez</p>
+            <p>Lideré la respuesta cuando un incidente de seguridad tocó Achs Corporativo y SalmonChile al mismo tiempo: evidencia, análisis, war-room con el cliente, restauración y endurecimiento posterior, con soporte a cumplimiento ANCI.</p>
+            <p class="logro-meta">Desarrolladora Full Stack · WordPress</p>
+            <p class="logro-links"><button type="button" data-open="achs-clinicas">Clínicas Achs Salud</button><button type="button" data-open="salmonchile">SalmonChile</button></p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">03</span>
+            <p class="skill-name">Flujo del equipo</p>
+            <p>Metí Git Flow y CI/CD con GitHub Actions y SonarQube en los repositorios del equipo, y sumé IA para el diagnóstico técnico y la documentación.</p>
+            <p class="logro-meta">Desarrolladora Full Stack · Git, GitHub Actions, SonarQube</p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">04</span>
+            <p class="skill-name">Causa raíz y rendimiento</p>
+            <p>Diagnostiqué causas raíz en infraestructura, configuración de servidor e integraciones de distintos proyectos, y apliqué mejoras de rendimiento que bajaron los tiempos de respuesta.</p>
+            <p class="logro-meta">Desarrolladora Full Stack</p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">05</span>
+            <p class="skill-name">CRM Keirón</p>
+            <p>Plugins propios para conectar WordPress con el CRM Keirón: panel de credenciales, pruebas de conectividad, mapeo de campos y controles de seguridad.</p>
+            <p class="logro-meta">Desarrolladora Full Stack · WordPress, CRM Keirón</p>
+            <p class="logro-links"><button type="button" data-open="achs-clinicas">Clínicas Achs Salud</button></p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">06</span>
+            <p class="skill-name">Estándares de la agencia</p>
+            <p>Definí y apliqué estándares de seguridad y rendimiento para los sitios WordPress que la agencia administra y desarrolla.</p>
+            <p class="logro-meta">Desarrolladora Full Stack · WordPress</p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">07</span>
+            <p class="skill-name">Traspaso de diez sitios</p>
+            <p>Organicé la documentación de traspaso de una cartera de 10 sitios: accesos, integraciones y procedimientos operativos.</p>
+            <p class="logro-meta">Desarrolladora Full Stack</p>
+          </li>
+          <li class="skill">
+            <span class="skill-index">08</span>
+            <p class="skill-name">Interfaces con código</p>
+            <p>Experiencias de interfaz con código propio, animación y comportamiento responsive, en campañas de alta visibilidad.</p>
+            <p class="logro-meta">Desarrolladora Full Stack · JavaScript, HTML5, CSS3</p>
+            <p class="logro-links"><button type="button" data-open="brandformance">Brandformance</button><button type="button" data-open="noak">Noak</button></p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </article>
+
+  <dialog class="form-pop" id="form-pop">
+    <p id="form-status"></p>
+    <button type="button" data-pop-close>Cerrar</button>
+  </dialog>
+
   <!-- Da la altura de scroll; cada bloque es un punto de parada -->
   <div id="track" aria-hidden="true"></div>
 
+  <!--ANALYTICS-->
+  <script src="analytics.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="projects.js"></script>
   <script src="main.js"></script>

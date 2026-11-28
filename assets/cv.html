@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Bianca de Petris | Full Stack Developer</title>
+    <style>
+        :root {
+            --primary-color: #1e293b;
+            --accent-color: #2563eb;
+            --text-color: #334155;
+            --light-bg: #f8fafc;
+            --border-color: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f1f5f9;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Header */
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: var(--primary-color);
+            letter-spacing: 0.5px;
+            margin-bottom: 0.25rem;
+        }
+
+        .subtitle {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.5rem;
+            font-size: 0.95rem;
+            color: #475569;
+            margin-bottom: 0.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .social-links a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.4rem;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+        }
+
+        .summary {
+            text-align: justify;
+        }
+
+        /* Skills Grid */
+        .skills-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.75rem;
+        }
+
+        .skill-item {
+            font-size: 0.95rem;
+        }
+
+        .skill-category {
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        /* Experience */
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 0.25rem;
+        }
+
+        .job-meta {
+            font-size: 0.9rem;
+            color: #64748b;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        ul {
+            margin-left: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .highlight-box {
+            background-color: var(--light-bg);
+            border-left: 4px solid var(--accent-color);
+            padding: 0.75rem 1rem;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+
+        .achievements-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        /* Education & Certifications */
+        .edu-item, .cert-item {
+            margin-bottom: 0.6rem;
+            font-size: 0.95rem;
+        }
+
+        .edu-title {
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        /* Print optimization */
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+            }
+            a {
+                color: var(--text-color) !important;
+                text-decoration: none !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Encabezado -->
+    <header>
+        <h1>BIANCA DE PETRIS</h1>
+        <div class="subtitle">Full Stack Developer | Calidad de Software, Arquitectura y Seguridad web</div>
+        <div class="contact-info">
+            <span>📞 +569 90079068</span>
+            <span>✉️ <a href="mailto:biancadepetris1998@gmail.com" style="color: inherit; text-decoration: none;">biancadepetris1998@gmail.com</a></span>
+            <span>📍 Santiago de Chile</span>
+        </div>
+        <div class="social-links">
+            <a href="https://cl.linkedin.com/in/bianca-de-petris" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/Biank123" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="#" target="_blank" rel="noopener noreferrer">Portafolio web</a>
+        </div>
+    </header>
+
+    <!-- Perfil Profesional -->
+    <section>
+        <h2>Perfil Profesional</h2>
+        <p class="summary">
+            Desarrolladora Full Stack especializada en WordPress y Drupal, con experiencia en mantenimiento y evolución de sitios web en producción, integración con servicios externos, administración de entornos de hosting y respuesta ante incidentes de seguridad. Acostumbrada a trabajar con múltiples plataformas y configuraciones de infraestructura, realizando diagnóstico de causa raíz, documentación técnica y coordinación con equipos externos para garantizar continuidad operativa y reducción de riesgos.
+        </p>
+    </section>
+
+    <!-- Habilidades Técnicas -->
+    <section>
+        <h2>Conocimientos Técnicos y Metodologías</h2>
+        <div class="skills-list">
+            <div class="skill-item"><span class="skill-category">Backend:</span> PHP, Node.js, Express, Python, SQL</div>
+            <div class="skill-item"><span class="skill-category">Frontend:</span> JavaScript, React, HTML5, CSS3, Bootstrap</div>
+            <div class="skill-item"><span class="skill-category">CMS y Plataformas:</span> WordPress, Drupal 11, WooCommerce, Liferay</div>
+            <div class="skill-item"><span class="skill-category">Infraestructura y Operaciones:</span> SSH, Linux, Apache, LiteSpeed, cPanel, Composer, Drush, MySQL</div>
+            <div class="skill-item"><span class="skill-category">Integraciones, Monitoreo y Automatización:</span> OAuth 2.0, Google Cloud Service Accounts, Google Sheets API, reCAPTCHA v3, APIs REST, Datadog, Monolog, integraciones CRM personalizadas (Keirón)</div>
+            <div class="skill-item"><span class="skill-category">Herramientas:</span> Visual Studio Code, Git, GitHub Actions, SonarQube, Jira, Notion, Cursor, Claude Code, Figma</div>
+            <div class="skill-item"><span class="skill-category">Metodologías y prácticas:</span> Agile, Scrum, Kanban, DevOps, CI/CD, Git Flow, Clean Code, Code Review</div>
+            <div class="skill-item"><span class="skill-category">Idiomas:</span> Español (nativo), Inglés (C1 - Advanced)</div>
+        </div>
+    </section>
+
+    <!-- Experiencia Laboral -->
+    <section>
+        <h2>Experiencia en el Área</h2>
+        <article>
+            <div class="job-header">
+                <h3>Desarrolladora Full Stack – Agencia Rompecabeza – Marketing Digital</h3>
+            </div>
+            <div class="job-meta">2024 – Actualidad | Jornada completa, contrato indefinido</div>
+            
+            <ul>
+                <li>Desarrollo y mantención de sitios WordPress y Drupal con themes y código personalizado, incluyendo animaciones interactivas y componentes personalizados con adaptación responsive para campañas y sitios corporativos.</li>
+                <li>Implementación de funcionalidades frontend/backend e Integración con APIs, CRMs y servicios externos.</li>
+                <li>Administración y soporte de múltiples sitios en producción bajo distintos entornos de hosting.</li>
+                <li>Resolución de incidencias técnicas, problemas de infraestructura y soporte operativo.</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Proyectos destacados:</strong> <a href="https://clinicaloscoihues.cl/" rel="noopener noreferrer" target="_blank">Clínica Los Coihues</a>, <a href="https://www.blumar.com/" rel="noopener noreferrer" target="_blank">Blumar</a>, <a href="https://www.mobilink.cl/" rel="noopener noreferrer" target="_blank">Mobilink</a>, <a href="https://altacomunicacion.com/" rel="noopener noreferrer" target="_blank">Alta</a>, <a href="https://www.cimenta.cl/" rel="noopener noreferrer" target="_blank">Cimenta</a>, <a href="https://www.seniorsuites.cl/" rel="noopener noreferrer" target="_blank">Senior Suites</a>, <a href="https://vraeaweb.udec.cl/" rel="noopener noreferrer" target="_blank">Udec - VRAEA</a>
+            </div>
+
+            <span class="achievements-title">Principales logros en el cargo:</span>
+            <ul>
+                <li>Desarrollé e hice el despliegue productivo de un sitio corporativo de Achs Salud, <a href="https://clinicaloscoihues.cl/" rel="noopener noreferrer" target="_blank">Clínica Los Coihues</a>, completo en Drupal desde cero en un plazo de tres semanas, adquiriendo dominio de la plataforma durante la misma ejecución del proyecto e implementando arquitectura de contenidos, filtro de noticias y buscadores, formularios, SEO técnico, integraciones externas y más de diez páginas especializadas.</li>
+                <li>Lideré la respuesta técnica simultánea ante incidentes de seguridad que afectaron dos sitios corporativos (<a href="https://www.clinicasachssalud.cl/" rel="noopener noreferrer" target="_blank">Achs Corporativo</a> y <a href="https://salmonchile.cl/" rel="noopener noreferrer" target="_blank">SalmonChile</a>) en WordPress, incluyendo documentación y recopilación de evidencia, análisis técnico, War-room con cliente, restauración operativa e implementación de medidas de endurecimiento posteriores con soporte a cumplimiento ANCI.</li>
+                <li>Participé en la mejora del flujo de trabajo del equipo de desarrollo implementando prácticas de Git Flow y CI/CD con GitHub Actions y SonarQube en los repositorios, además de integrar IA aplicada a diagnóstico técnico y documentación.</li>
+                <li>Diagnostiqué causas raíz en problemas complejos de infraestructura, configuraciones de servidor e integraciones externas de diferentes proyectos, e implementé mejoras de rendimiento que redujeron tiempos de respuesta y mejoraron la experiencia de usuario.</li>
+                <li>Desarrollé y mantuve integraciones personalizadas entre WordPress y CRM Keirón mediante plugins propios, incluyendo panel administrativo dentro del CMS para configuración de credenciales, pruebas de conectividad y validación de endpoints, activación por formulario con mapeo dinámico de campos y controles de seguridad.</li>
+                <li>Definí y apliqué estándares de seguridad y rendimiento para sitios WordPress administrados y desarrollados por la agencia, reduciendo riesgos operativos y fortaleciendo la plataforma frente a vulnerabilidades conocidas.</li>
+                <li>Elaboré y organicé la documentación técnica de traspaso de servicio de cliente con una cartera de 10 sitios web, incluyendo accesos, integraciones y procedimientos operativos.</li>
+                <li>Desarrollé experiencias frontend interactivas para webs y campañas digitales de alta visibilidad, incluyendo componentes animados, elementos dinámicos y comportamiento responsive implementados desde código personalizado, como <a href="https://altacomunicacion.com/brandformance/" rel="noopener noreferrer" target="_blank">Brandformance</a> o <a href="https://noak.cl/" rel="noopener noreferrer"target="_blank">Noak</a>.</li>
+            </ul>
+        </article>
+    </section>
+
+    <!-- Educación -->
+    <section>
+        <h2>Educación</h2>
+        <ul>
+            <li class="edu-item">
+                <span class="edu-title">Desarrolladora Full Stack JavaScript</span> – Generation Chile | Mayo – Agosto 2024 (Intensivo de 536 horas)
+            </li>
+            <li class="edu-item">
+                <span class="edu-title">Pedagogía en Educación Media, mención Filosofía</span> – Universidad de Chile | 2021 – 2023 (Completa)
+            </li>
+            <li class="edu-item">
+                <span class="edu-title">Licenciatura en Filosofía</span> – Universidad de Chile | 2019 – 2021 (Completa)
+            </li>
+        </ul>
+    </section>
+
+    <!-- Certificaciones -->
+    <section>
+        <h2>Otras Certificaciones</h2>
+        <ul>
+            <li class="cert-item"><strong>Linux: Administración de servidores (DHCP, DNS, Apache, Nginx)</strong> – Udemy (2025)</li>
+            <li class="cert-item"><strong>Curso SEO: Posicionamiento web desde cero</strong> – Udemy (2025)</li>
+            <li class="cert-item"><strong>Fundamentos profesionales del desarrollo de software</strong> – LinkedIn Learning (2024)</li>
+            <li class="cert-item"><strong>Fundamentos de ciberseguridad</strong> – LinkedIn Learning (2024)</li>
+            <li class="cert-item"><strong>Diseño web con HTML5 + CSS</strong> – AIEP (2024)</li>
+            <li class="cert-item"><strong>Figma</strong> – Desafío LATAM (2024)</li>
+            <li class="cert-item"><strong>CSS avanzado</strong> – Desafío LATAM (2024)</li>
+            <li class="cert-item"><strong>WordPress</strong> – SENCE (2024)</li>
+            <li class="cert-item"><strong>SQL Interactivo</strong> – Desafío LATAM (2024)</li>
+            <li class="cert-item"><strong>Fundamentos de Git y GitHub</strong> – Desafío LATAM (2024)</li>
+        </ul>
+    </section>
+</div>
+
+</body>
+</html>
