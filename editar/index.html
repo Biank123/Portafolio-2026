@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Editor · portafolio</title>
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <header class="top">
+    <p class="brand">bianca<span>.dev</span> · editor</p>
+    <p class="notice">Borrador. Todavía no guarda nada en la landing.</p>
+  </header>
+
+  <div class="shell">
+    <nav class="menu" aria-label="Secciones">
+      <button type="button" class="is-active" data-panel="inicio">Inicio</button>
+      <button type="button" data-panel="sobre">Sobre mí</button>
+      <button type="button" data-panel="experiencia">Experiencia</button>
+      <button type="button" data-panel="stack">Stack</button>
+      <button type="button" data-panel="proyectos">Proyectos</button>
+      <button type="button" data-panel="contacto">Contacto</button>
+      <button type="button" data-panel="seo">SEO</button>
+    </nav>
+
+    <main>
+      <section class="panel is-active" id="inicio">
+        <h1>Inicio</h1>
+        <label>Antetítulo <input value="hola, soy"></label>
+        <label>Nombre <input value="Bianca de Petris"></label>
+        <label>Rol <input value="Desarrolladora Full Stack"></label>
+        <label>Qué hago <textarea rows="2">sitios en producción: WordPress, Drupal, integraciones y seguridad</textarea></label>
+        <label>Ahora <textarea rows="2">en Rompecabeza, jornada completa, desde 2024</textarea></label>
+      </section>
+
+      <section class="panel" id="sobre" hidden>
+        <h1>Sobre mí</h1>
+        <label>Texto <textarea rows="4">Desarrolladora full stack en WordPress y Drupal. Mantengo y hago evolucionar sitios que ya están en producción: código propio, integraciones y hosting.</textarea></label>
+        <label>Segundo párrafo <textarea rows="3">Si algo falla, diagnostico la causa, documento y coordino con quien haga falta para que el sitio siga en línea. También cuido seguridad, rendimiento y el traspaso técnico.</textarea></label>
+        <h2>Cómo trabajo</h2>
+        <p class="hint">Cada bloque es un punto de la lista. El orden de la página sigue este orden.</p>
+        <div class="repeat">
+          <label>Título <input value="Sitios en producción"></label>
+          <label>Texto <textarea rows="2">Mantengo y hago evolucionar WordPress y Drupal que ya están en línea.</textarea></label>
+        </div>
+        <button type="button" class="add" data-add="repeat">Agregar punto</button>
+      </section>
+
+      <section class="panel" id="experiencia" hidden>
+        <h1>Experiencia</h1>
+        <label>Intro <input value="En Rompecabeza desde 2024, jornada completa."></label>
+        <div class="repeat">
+          <label>Fecha <input value="ahora"></label>
+          <label>Lugar <input value="Rompecabeza"></label>
+          <label>Rol <input value="Desarrolladora Full Stack · 2024 – actualidad"></label>
+          <label>Detalle <textarea rows="2">Contrato indefinido. Sitios WordPress y Drupal en producción, integraciones, hosting y respuesta ante incidentes.</textarea></label>
+        </div>
+        <button type="button" class="add" data-add="repeat">Agregar experiencia</button>
+        <h2>Certificaciones</h2>
+        <div class="repeat">
+          <label>Certificación <input value="Linux: administración de servidores · Udemy · 2025"></label>
+        </div>
+        <button type="button" class="add" data-add="repeat">Agregar certificación</button>
+      </section>
+
+      <section class="panel" id="stack" hidden>
+        <h1>Stack</h1>
+        <p class="hint">El nombre se escribe una vez. En Proyectos se elige de esta lista, para no repetirlo a mano.</p>
+        <div class="groups">
+          <fieldset>
+            <legend>backend</legend>
+            <label>Tecnología <input value="PHP"></label>
+            <button type="button" class="add" data-add="label">Agregar</button>
+          </fieldset>
+          <fieldset>
+            <legend>frontend</legend>
+            <label>Tecnología <input value="JavaScript"></label>
+            <button type="button" class="add" data-add="label">Agregar</button>
+          </fieldset>
+          <fieldset>
+            <legend>cms</legend>
+            <label>Tecnología <input value="WordPress"></label>
+            <button type="button" class="add" data-add="label">Agregar</button>
+          </fieldset>
+        </div>
+        <button type="button" class="add" data-add="group">Agregar grupo</button>
+      </section>
+
+      <section class="panel" id="proyectos" hidden>
+        <h1>Proyectos</h1>
+        <p class="hint">La lista muestra los proyectos. El formulario de la derecha es la ficha: al conectar el editor, cada nombre abre la suya y ese texto queda en el HTML para buscadores e IA.</p>
+        <div class="project-layout">
+          <ul class="project-list">
+            <li><button type="button" class="is-active">Clínica Los Coihues</button></li>
+            <li><button type="button">Blumar</button></li>
+            <li><button type="button">Cimenta</button></li>
+            <li><button type="button">Senior Suites</button></li>
+            <li><button type="button">Mobilink</button></li>
+            <li><button type="button">Alta Comunicación</button></li>
+            <li><button type="button">Brandformance</button></li>
+            <li><button type="button">Belltech</button></li>
+            <li><button type="button">Clínicas Achs Salud</button></li>
+            <li><button type="button">SalmonChile</button></li>
+            <li><button type="button">Noak</button></li>
+            <li><button type="button">UdeC VRAEA</button></li>
+            <li><button type="button">Kaufmann y Fuso</button></li>
+          </ul>
+          <div class="project-fields">
+            <label>Nombre <input value="Clínica Los Coihues"></label>
+            <label>Resumen <input value="El único sitio de Achs Salud que construí: Drupal, y sigue en mantención."></label>
+            <label>Tipo
+              <select>
+                <option>Proyecto</option>
+                <option>Mantención</option>
+                <option selected>Proyecto y mantención</option>
+              </select>
+            </label>
+            <label>Participación <input value="Sitio propio, sigue a cargo"></label>
+            <label>Plazo <input value="3 semanas de desarrollo"></label>
+            <label>Stack <input value="Drupal 11, PHP, Google Sheets API"></label>
+            <label>Qué es <textarea rows="4">Es el sitio corporativo de Achs Salud.</textarea></label>
+            <label>Qué hice <textarea rows="3">Arquitectura de contenidos, filtro de noticias y buscadores.</textarea></label>
+            <label>Qué quedó <textarea rows="2">Aprender Drupal mientras el sitio tenía que salir.</textarea></label>
+            <label>Demo <input value="https://clinicaloscoihues.cl/"></label>
+            <label>Repositorio <input placeholder="Vacío si el código no es público"></label>
+          </div>
+        </div>
+        <button type="button" class="add" id="add-project">Agregar proyecto</button>
+      </section>
+
+      <section class="panel" id="contacto" hidden>
+        <h1>Contacto</h1>
+        <label>Texto <textarea rows="2">Estoy en Santiago de Chile. Si tienes un proyecto o una vacante, escríbeme.</textarea></label>
+        <label>GitHub <input value="https://github.com/Biank123"></label>
+        <label>LinkedIn <input value="https://cl.linkedin.com/in/bianca-de-petris"></label>
+        <label>Teléfono <input value="+569 90079068"></label>
+        <label>Correo <input value="biancadepetris1998@gmail.com"></label>
+      </section>
+
+      <section class="panel" id="seo" hidden>
+        <h1>SEO</h1>
+        <label>Meta title <input value="Desarrolladora Full Stack en Santiago | Bianca de Petris"></label>
+        <label>Meta description <textarea rows="3">Desarrolladora full stack en Santiago. Diseño interfaces claras y escribo código a medida para cada cliente. Revisa mis proyectos y escríbeme.</textarea></label>
+        <p class="hint">El canonical, el sitemap y la analítica salen de config.php cuando exista el dominio.</p>
+      </section>
+
+      <footer class="savebar">
+        <button type="button" id="save">Guardar</button>
+        <p id="save-status" role="status"></p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="editor.js"></script>
+</body>
+</html>

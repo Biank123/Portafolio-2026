@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /config.php
+Disallow: /contacto.php
+Disallow: /storage/
+Disallow: /editar/
+
+# Sitemap: https://tudominio.cl/sitemap.xml
